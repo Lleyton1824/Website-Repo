@@ -1,0 +1,97 @@
+.policy-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 48px;
+    min-height: 60vh;
+}
+
+.policy-container h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #2d2d2d;
+    margin-bottom: 24px;
+}
+
+.policy-container h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #2d2d2d;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.policy-container h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #2d2d2d;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.policy-container p {
+    font-size: 18px;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.policy-container p strong {
+    color: #2d2d2d;
+    font-weight: 600;
+}
+
+.policy-container ul, .policy-container ol {
+    list-style-position: inside;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.policy-container ul li, .policy-container ol li {
+    font-size: 18px;
+    color: #4a4a4a;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.policy-container ul li a {
+    color: #4a4a4a;
+    text-decoration: underline;
+    transition: opacity 0.2s;
+}
+
+.policy-container ul li a:hover {
+    opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .policy-container {
+        padding: 60px 32px;
+    }
+
+    .policy-container h1 {
+        font-size: 36px;
+    }
+
+    .policy-container h2 {
+        font-size: 24px;
+        margin-top: 30px;
+    }
+
+    .policy-container h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .policy-container {
+        padding: 40px 20px;
+    }
+
+    .policy-container h1 {
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wall Corporation SA - Home Page</title>
+    <!-- 1. Add EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- =================================================================
+     HEADER
+     ================================================================== -->
+    <header class="header">
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="header-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="#featured-products">Services</a>
+            <a href="#about-us">About</a>
+            <a href="refund-policy.html#contact-us">Contact</a>
+            <a href="#get-in-touch" class="quote-btn-mobile">Get A Quote</a>
+        </nav>
+        <h1 class="header-title">The Wall Corporation SA</h1>
+        <a href="#get-in-touch" class="quote-btn">Get A Quote</a>
+    </header>
+
+    <!-- =================================================================
+     ANIMATED BANNER
+     ================================================================== -->
+    <div class="banner">
+        <div class="banner-content">
+            <span>Send us an enquiry</span>
+            <span class="banner-divider">〰</span>
+            <span>Precision in Every Wall</span>
+            <span class="banner-divider">〰</span>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     MAIN CONTENT (INTRO)
+     ================================================================== -->
+    <div class="main-content">
+        <div class="main-text">
+            <h1>Discover Premium Solutions</h1>
+            <p><strong>The Wall Corporation SA</strong> transforms ordinary walls into lasting design statements.</p>
+            <p>We specialize in <strong>Natural Colour Cement, Textured Venetian Walls,</strong> and <strong>Marble
+                    Finish</strong> surfaces, creating
+                spaces that feel modern, refined and timeless.</p>
+            <p>To complete the look, we also offer expert <strong>wall polishing</strong> and <strong>painting
+                    services</strong>, delivering smooth
+                finishes and flawless results from start to finish. Whether it's a home, office or commercial space, we
+                bring craftsmanship, quality, and style to every wall we touch.</p>
+            <a href="#get-in-touch" class="main-quote-btn-mobile">Get A Quote</a>
+        </div>
+        <div class="main-image">
+            <img src="images/staircase-photo.jpg" alt="Staircase with modern wall finish" />
+        </div>
+    </div>
+
+    <!-- =================================================================
+     FEATURED PRODUCTS
+     ================================================================== -->
+    <div class="featured-products" id="featured-products">
+        <h2>Featured Products</h2>
+        <div class="product-list">
+            <div class="product-item">
+                <img src="images/textured-wall-design.jpg"
+                    alt="Custom textured wall design" />
+                <h3>Textured Venetian Walls</h3>
+                <p>Custom-crafted textured finishes that add depth, character, and a distinctive architectural feel to
+                    any space. Clients can share their inspiration, and we bring their vision to life with
+                    custom-crafted wall designs</p>
+            </div>
+            <div class="product-item">
+                <img src="images/marble-finish.jpg"
+                    alt="Elegant marble finish on a wall" />
+                <h3>Marble Finish Venetian Walls</h3>
+                <p>Elegant wall finishes inspired by natural plastered marble textures, delivering a luxurious look with
+                    seamless precision and durability.</p>
+            </div>
+            <div class="product-item">
+                <img src="images/venetian-plaster.jpg"
+                    alt="Wall with venetian plaster finish" />
+                <h3>Colour Cement Walls</h3>
+                <p>A seamless, contemporary wall finish made with pigmented cement for a raw yet refined look. Durable,
+                    stylish, and perfect for minimalist and industrial spaces.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =================================================================
+     ADDITIONAL SERVICES
+     ================================================================== -->
+    <div class="additional-services">
+        <h2>Additional services</h2>
+        <div class="services-list">
+            <div class="service-item">
+                <img src="images/wall-polishing.jpg"
+                    alt="Warm beige interior with textured plaster walls and pampas grass" />
+                <h3>Wall Polishing Services</h3>
+                <p>Expert wall polishing services to create smooth, even surfaces with a refined finish.
+                    Our process improves durability and prepares walls for long-lasting beauty.</p>
+            </div>
+
+            <div class="service-item">
+                <img src="images/wall-painting.jpg"
+                    alt="Soft green living room with natural light and plants" />
+                <h3>Home Painting Services</h3>
+                <p>Our wall painting services deliver clean, precise, and high-quality results. Client can choose their
+                    own color and brand of choice.
+                    Our team will use their techniques and skills to enhance and protect your interior and exterior
+                    walls. </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =================================================================
+     SCHEDULE APPOINTMENT
+     ================================================================== -->
+    <div class="schedule-appointment">
+        <div class="schedule-appointment-wrapper">
+            <div class="schedule-appointment-left">
+                <h2>Schedule your<br>appointment</h2>
+                <p>Book your on-site consultation today and let our team of skilled professionals guide you in selecting
+                    the perfect materials to enhance your home. Our experts are committed to delivering top-notch
+                    service and tailored solutions for all your needs.</p>
+            </div>
+            <div class="schedule-appointment-right">
+                <img src="images/schedule-appointment-wall.jpg"
+                    alt="Close up of a textured wall finish" />
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     Q&A ACCORDION
+     ================================================================== -->
+    <div class="q-and-a">
+        <div class="qa-wrapper">
+            <div class="qa-left">
+                <h2>Your Questions, Answered</h2>
+            </div>
+            <div class="qa-list">
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>What services do you offer?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>At The Wall Corporation SA, we specialise in high-end decorative wall finishes. Our services
+                            include textured wall finishes, marble-effect finishes, colour cement, wall polishing, and
+                            professional wall painting. Each finish is crafted to elevate spaces with depth, character,
+                            and a modern luxury feel. </p>
+                    </div>
+                </div>
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>How do I get started?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>Getting started is simple. Reach out to us via phone, WhatsApp, or email to discuss your
+                            project.
+                            We'll assess your space, understand your vision, and recommend the best finish for your
+                            walls.
+                            From there, we'll provide a clear quote and timeline before work begins.
+                        </p>
+                    </div>
+                </div>
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>How can i contact you?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>You can contact us directly through our website's contact form, or via phone and WhatsApp. We
+                            aim to respond promptly and are always happy to answer questions or arrange a consultation.
+                        </p>
+                    </div>
+                </div>
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>What's it like to work with you?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>We pride ourselves on professionalism, clear communication, and attention to detail. From the
+                            first consultation to final handover, we keep you informed, respect your space, and deliver
+                            finishes to a high standard. Our goal is a smooth process and a result you're proud of. </p>
+                    </div>
+                </div>
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>What is the project timeline?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>Project timelines vary depending on the size of the space, surface condition, and chosen
+                            finish. Most projects take 3-5 working days. We'll give you an estimated timeline upfront
+                            and keep you updated throughout the process. </p>
+                    </div>
+                </div>
+                <div class="qa-item">
+                    <button class="qa-question">
+                        <span>How durable are your finishes?</span>
+                        <span class="qa-toggle">+</span>
+                    </button>
+                    <div class="qa-answer">
+                        <p>Our wall finishes are designed to be highly durable and long-lasting. When applied correctly
+                            and properly maintained, they resist cracking, peeling, and everyday wear. Many of our
+                            finishes can also be sealed for added protection, making them suitable for both residential
+                            and commercial spaces. We always recommend the best finish and protection system based on
+                            the specific environment and usage of your space. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     ABOUT US
+     ================================================================== -->
+    <div class="about-us" id="about-us">
+        <div class="about-us-wrapper">
+            <div class="about-us-left">
+                <img src="images/about-us-image.jpg"
+                    alt="A stylish room showcasing a finished wall">
+            </div>
+            <div class="about-us-right">
+                <h2>About our company</h2>
+                <p>The Wall Corporation SA was founded with a simple vision: to redefine walls as a key design element, not just
+                    a background. We believe great spaces begin with strong surfaces, carefully crafted using the right
+                    materials, techniques, and attention to detail.</p>
+                <p>Our core products - <strong>Natural Colour Cement, Textured Wall Design,</strong> and <strong>Marble
+                        Finish</strong> - are designed to combine durability with modern aesthetics. Each finish is
+                    applied with precision to ensure a unique and high-quality result that enhances the character of any
+                    space.</p>
+                <p>In addition to decorative finishes, we provide professional wall polishing and painting services,
+                    offering complete surface solutions under one roof. From concept to completion, our team is
+                    committed to excellence, reliability, and customer satisfaction.</p>
+                <p>At <strong>The Wall Corporation SA,</strong> we don't just finish walls - we create surfaces that make a
+                    statement.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     SOCIAL MEDIA LINKS
+     ================================================================== -->
+    <div class="socials">
+        <div class="socials-wrapper">
+            <h2>Follow Us on Social</h2>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/the_wall_corporation_sa" class="social-btn" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61586449042479" class="social-btn" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.tiktok.com/@the_wallcorporation_sa" class="social-btn" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     GET IN TOUCH (CONTACT FORM)
+     ================================================================== -->
+    <div class="get-in-touch" id="get-in-touch">
+        <div class="get-in-touch-wrapper">
+            <div class="get-in-touch-left">
+                <h2>Get in Touch</h2>
+                <p>If you're interested in working with us, complete the form with a few details about your project.
+                    We'll review your message and get back to you within 24 hours.</p>
+            </div>
+            <div class="get-in-touch-right">
+                <!-- 2. Update form for EmailJS -->
+                <form name="quote" id="quote-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name <span class="required-text">(required)</span></label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name <span class="required-text">(required)</span></label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email <span class="required-text">(required)</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <p class="section-label">What services are you interested in?</p>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="texturedWall" name="services[]" value="Textured Venetian Walls">
+                            <label for="texturedWall">Textured Venetian Walls</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="marbleFinish" name="services[]" value="Marble Finish Venetian Walls">
+                            <label for="marbleFinish">Marble Finish Venetian Walls</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="colourCement" name="services[]" value="Colour Cement Walls">
+                            <label for="colourCement">Colour Cement Walls</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="wallPolishing" name="services[]" value="Wall Polishing Services">
+                            <label for="wallPolishing">Wall Polishing Services</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="wallPainting" name="services[]" value="Wall Painting Services">
+                            <label for="wallPainting">Wall Painting Services</label>
+                        </div>
+                    </div>
+
+                    <p class="section-label">Budget</p>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="budgetLow" name="budget" value="low">
+                            <label for="budgetLow">&lt; R15,000</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="budgetHigh" name="budget" value="high">
+                            <label for="budgetHigh">&gt; R15,000</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="budgetUnsure" name="budget" value="unsure">
+                            <label for="budgetUnsure">Not sure</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="squareMeters">Square metre (m2) <span class="required-text">(required)</span></label>
+                        <input type="text" id="squareMeters" name="squareMeters" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectDetails">Project Details <span
+                                class="required-text">(required)</span></label>
+                        <textarea id="projectDetails" name="projectDetails" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+     FOOTER
+     ================================================================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <h2>The Wall Corporation SA</h2>
+        </div>
+        <div class="footer-content">
+            <div class="footer-section location">
+                <h4>Location</h4>
+                <p><a href="https://www.google.com/maps/place/Durbanville,+Cape+Town,+7550" target="_blank">Durbanville, Cape Town, 7550</a></p>
+            </div>
+            <div class="footer-section company">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about-us">About Us</a></li>
+                    <li><a href="refund-policy.html">Refund Policy</a></li>
+                    <li><a href="terms-of-service.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h4>Contact</h4>
+                <p><a href="mailto:thewallcosa@gmail.com">thewallcosa@gmail.com</a></p>
+                <p><a href="tel:0795657854">079 565 7854</a></p>
+            </div>
+        </div>
+    </footer>
+    <!-- 3. Add EmailJS form handling script -->
+    <script type="text/javascript">
+        (function() {
+            // IMPORTANT: Replace with your Public Key from your EmailJS account.
+            // You can find it in your EmailJS dashboard -> Account.
+            emailjs.init({
+                publicKey: "TzJDZDU1ayYmsVEFf",
+            });
+        })();
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const quoteForm = document.getElementById('quote-form');
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', function(event) {
+                    event.preventDefault();
+
+                    // IMPORTANT: Replace with your Service ID and Template ID.
+                    const serviceID = 'service_e7t6reh';
+                    const templateID = 'template_4e5od2h';
+
+                    const submitBtn = this.querySelector('.submit-btn');
+                    const originalBtnText = submitBtn.textContent;
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'Sending...';
+
+                    // Create a templateParams object.
+                    // The keys (e.g., 'firstName', 'services') MUST MATCH the variables in your EmailJS template.
+                    const templateParams = {
+                        firstName: this.firstName.value,
+                        lastName: this.lastName.value,
+                        email: this.email.value,
+                        phone: this.phone.value,
+                        services: Array.from(this.querySelectorAll('input[name="services[]"]:checked')).map(cb => cb.value).join(', ') || 'None selected',
+                        budget: this.querySelector('input[name="budget"]:checked') ? this.querySelector('input[name="budget"]:checked').value : 'Not specified',
+                        squareMeters: this.squareMeters.value,
+                        projectDetails: this.projectDetails.value,
+                        from_name: `${this.firstName.value} ${this.lastName.value}`,
+                        reply_to: this.email.value,
+                        // Map projectDetails to 'message' as it is a common default variable in EmailJS templates
+                        message: this.projectDetails.value
+                    };
+
+                    console.log('Sending EmailJS data:', templateParams);
+
+                    emailjs.send(serviceID, templateID, templateParams)
+                        .then(() => {
+                            // Redirect to thank you page on success
+                            window.location.href = 'thank-you.html';
+                        }, (err) => {
+                            console.error('EmailJS FAILED...', err);
+                            alert('Sorry, there was an error sending your message. Please try again later.');
+                            // Re-enable the button and restore text
+                            submitBtn.disabled = false;
+                            submitBtn.textContent = originalBtnText;
+                        });
+                });
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
